@@ -1,0 +1,5 @@
+{
+  "name": "AP Stylebook Copy Checker",
+  "description": "An application to check written copy for adherence to the Associated Press (AP) Stylebook 57th Edition. Users can upload .txt or .md files, provide a custom dictionary and names, and receive AI-powered suggestions for style corrections, which can then be exported.",
+  "requestFramePermissions": []
+}
